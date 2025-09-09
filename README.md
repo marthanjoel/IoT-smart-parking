@@ -1,29 +1,81 @@
-# Smart Car Parking With Mobile Application
+###**🚗 Smart Car Parking IoT**
+📖 Project Overview
+
+This project is a Smart Car Parking System with Mobile Application.
+It demonstrates how IoT sensors and a mobile app can be used to manage parking slots efficiently.
+
+Sensors detect when a car is present in a parking slot.
+
+Data is sent to the system for real-time updates.
+
+A Flutter-based mobile app displays slot availability to users.
 
 
-## Getting Started
+--
+##⚙️ Setup Steps
 
-This project is a starting point for a Flutter application.
-## Presentation link : <a href="https://www.canva.com/design/DAFdurFydeg/XtB_sUd2ZbmzV-jLP6wzTQ/view?utm_content=DAFdurFydeg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"> Link <a/>
-## Snopsys link : <a href="https://docs.google.com/document/d/1ZsyngNLY_X-dFTtt3dfCJGs07xzUuPtQ/edit?usp=sharing&ouid=103362632489635974097&rtpof=true&sd=true"> Link <a/>
-## App link : <a href="https://github.com/MrNitishroy/Smart_car_parking_IOT/releases/download/Download/app-release.apk"> Link <a/>
+Clone this repository and open it in your editor.
 
-<a href="https://github.com/MrNitishroy/Smart_car_parking_IOT/releases/download/Download/Car_parking_app.apk"> <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhiCNHoK-BxTFyf-D7vzSNtGAsXun9e105dAXMKvDE7ilG86WSqiwHI_om6WEJQV47X8EmzP43rY_k2iRR1fX7I_oZg1GyswbRXmh02JgY0jFIn0IA-oCMMSIgUBX8YlwMk5QtP75shuYxHa-vDjDpkklPsjMz6A96dXkTZOHzlGiW1qtlzM0FPrPeXwg/s309/donwload%20app.png"></a>
+Install dependencies using flutter pub get.
 
-<a href='https://me-qr.com' border='0' style='cursor:pointer;display:block'><img src='https://cdn.me-qr.com/qr/56199536.png?v=1681396540' alt='Create qr code for free'></a><a href='https://me-qr.com' border='0' style='cursor:default;display:none'>Create qr code for free</a>
+Run the application on your preferred platform (Android, iOS, or web) using flutter run.
+
+Simulated sensor data is already integrated for demonstration.
+
+Run the Tkinter simulation:
+python3 smart_parking_tk.py
+
+--
+##🚧 Challenges Faced
+
+Compatibility issues between different Flutter versions.
+
+Ensuring real-time updates between the IoT system and the app.
+
+Designing a simple but effective user interface.
+
+Simulating hardware sensors in a software-only environment.
+
+--
+##🛠️ How the Simulation Works
+
+Parking slots are represented in the app’s interface.
+
+Each slot’s status (occupied / empty) is updated based on simulated IoT sensor data.
+
+The app continuously refreshes to show the real-time availability of slots.
+---
+
+##🔧 Sensors / Devices Emulated
+
+Since this project is a simulation, the following devices are emulated:
+
+IR (Infrared) Sensors – used to detect the presence of cars in slots.
+
+ESP8266/NodeMCU (simulated) – sends data from sensors to the cloud/app.
+
+Mobile App (Flutter) – displays slot availability.
+
+--
+##🚀 Future Improvements
+
+Integrate with Firebase for real IoT data storage.
+
+Add payment integration (e.g., pay-per-parking-slot).
+
+Use Google Maps API to show parking locations.
+
+Implement notifications to alert users when slots are available.
+
+Deploy on Raspberry Pi or ESP8266 for real-world testing.
+
+---
+##👤 Author
+
+LUTWAMA JOEL MARTHAN
 
 
-## Flutter app 
 
-![Car Parking App](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYZU7y1HuTl7fvxCITvZ7Lsg4CucHiR6OPRaCdJnG3nfop2gKlRZI7omprNYaXWffpUnpy2jpnXGACeNfUwHSK-_KBVcPQFcpL_uyObTYY8nG4YB1y_uAwGI6STG7iy0lPnefUHlYCkl14Lrqs7uaYZL733vmHQkc4QLNjc4qli5qRYqxm9OABEOO1nA/s1280/STATION%20With%20Application.png)
-
-
-## Screenshot
-
-![Splace](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilTaZA6kVpSDT2EaTkIst8kSrOnsonY24TITKr6vfFnfNQvhdY8_YcN06eR-i7BG5CDJBvCsbMNEzg8hKJXEY4HvEgmRPXCPDnf47_wehOZ8Q54xHtZNyYu_suoMt0phOkC_HZqzvy8-hMxCiOi-dTZy1m-xgy2GxrU1il2N2Z7E0nheWsCoN-JIR7rQ/s1200/spalce.jpg)
-![Homepage](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgL8rEG_lVdItYOR37K8wkOczbVRmBTgj-F79byw6bH5sR61_aexB1ZOkshqoBGpvFWag-1vYGBGNsBwb0kPFeuzG8JbEvXs5Z7SwBw_LvGefG2_35cYmQuFlMlDn-bMsORvVTPJbJX_Ij7GAFy3l6LrZnU8AFxNTvTpq4da7GEQIybO6USPO5ED2zgtg/s1200/home%20page.jpg)
-![Booking page](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT2kuefilevwIcx3s3lSCnSSPK0bMsswgChivlTggmAGbNoQfdmrK9f5KvFwHd90vT3gAOdeHOrN5PU1v3i4CT3zdqNtLEQE_yMs8n6SFt5gWIizgPiGBboo8zg728PNJbfGYHmIOnqHI-vUuXo1CHmzrw-B8eWSZaEFnxkxa7pOv469pnHZonFDxvyw/s1200/book%20slot.jpg)
-![Booking Confimed](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4zJsS6jTNMn_TuLVfTcZMllvKkWxFxaYu7zMtx1paszWGAcs_1WjfH5s-UfnrJ_A9ZAW3uGeovj13u2dliR_3FXyMtYx6h4dS3fTygXDaBScusHhkAbRBpWVQ_NHpFUoFeM35wAb8tsySGhkH2MIhEtZMDxUjG2krLcHwmS_KuxueRCLTV7rj2FznZA/s1200/payment%20done.jpg)
 
 
 
